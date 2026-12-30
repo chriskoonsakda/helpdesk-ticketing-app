@@ -4,8 +4,7 @@ const app: Express = express();
 const port = process.env.PORT || 3000;
 
 app.get('/api/health', (req: Request, res: Response) => {
-  let health = {"status": "ok"};
-  res.json(health);
+  res.json({status: 'ok'});
 });
 
 app.listen(port, () => {
